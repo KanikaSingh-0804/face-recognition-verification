@@ -35,3 +35,5 @@ An end-to-end face verification and identification system. It decides whether tw
     .\.venv\Scripts\Activate.ps1
     pip install -r requirements.txt
     pip install -r requirements-dev.txt
+
+    phase-1 is in progress
