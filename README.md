@@ -1,6 +1,6 @@
 # Face Recognition: Verification and Gallery Identification
 
-> Work in progress: an end-to-end learning and portfolio project. Current phase: 1 (environment setup).
+> Work in progress: an end-to-end learning and portfolio project.
 
 ## Problem
 An end-to-end face verification and identification system. It decides whether two face images belong to the same person (1:1), and matches a face against a small gallery of consenting enrolled users while rejecting unknown faces (1:N). It uses a pretrained face-embedding model with cosine-similarity matching, evaluated on the public LFW benchmark and a consented personal gallery.
@@ -33,7 +33,6 @@ An end-to-end face verification and identification system. It decides whether tw
 ## Setup (Windows)
     py -3.11 -m venv .venv
     .\.venv\Scripts\Activate.ps1
-    pip install -r requirements.txt
     pip install -r requirements-dev.txt
 
-    phase-1 is in progress
+ 
