@@ -1,0 +1,25 @@
+# --- Private data: never on GitHub ---
+data/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.webp
+*.heic
+
+# Exception: charts and diagrams for the README (never gallery faces)
+!docs/figures/*.png
+
+# --- Generated files: embeddings and model weights ---
+*.npy
+*.npz
+*.pkl
+*.pt
+*.pth
+*.onnx
+
+# --- Python and tools ---
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
