@@ -35,4 +35,4 @@ An end-to-end face verification and identification system. It decides whether tw
     .\.venv\Scripts\Activate.ps1
     pip install -r requirements-dev.txt
 
- 
+ **Phase 1 — Environment.** Local development in VS Code with Python 3.11 in a project virtual environment. Runtime dependencies are pinned in `requirements.txt` (NumPy, OpenCV headless, Pillow, Matplotlib, pandas); development tools are in `requirements-dev.txt` (ipykernel, nbstripout). Privacy safeguards: `data/`, all image formats and embedding/model files are git-ignored, and `nbstripout` strips notebook outputs on every commit, so personal photos cannot reach the repository. Reusable code lives in `src/` and is imported by notebooks; the first helper, `load_rgb`, raises a clear error for unreadable files instead of failing silently.
